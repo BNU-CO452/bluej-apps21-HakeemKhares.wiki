@@ -1,5 +1,4 @@
 # App21-01 Student Enrolments
-![App211-enrollments](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App211a.jpg)
 ## Description
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.      
 See [BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
@@ -37,7 +36,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by a link to the students own text file*  
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests01.txt)
+
 
 ## New Requirements
 1. A new class called Module and create a suitable constructor
