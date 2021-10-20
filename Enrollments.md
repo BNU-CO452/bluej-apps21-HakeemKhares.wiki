@@ -67,6 +67,8 @@ Test Stage 2
 
 [Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app211-enrollments/tests/Test2)
 
+[Code](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app211-enrollments/tests/Code.txt)
+
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
 
