@@ -77,7 +77,10 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results are recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage1)     
+[Link to my Code](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/finalcode.txt)
+
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage1)  
+   
 [Link to the Terminal Window Tests Stage 2.0](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage2.0)
 [Link to the Terminal Window Tests Stage 2.5](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage2.5)
 
@@ -98,4 +101,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. So as an improvement, it could convert test scores into a percentage using values the user inputs i.e score/total possible score
 3. There is no room for extra credit.
 4. My code does not produce a 0 as an overall grade if one of the module grades is a fail. I would need an "if/else" statement to say "if there is a mark <40, make finalGrade F. else display finalGrade." I do not know where in the code to put this statement though. 
-5. 
+5. There is no user interface.
