@@ -5,7 +5,7 @@ you are unfamiliar with that please read [The BSc Awards wiki page](https://gith
 
 The application is used to calculate the final mark and grade for a student who has completed four modules as part of their course.  To complete a module the students must be awarded a mark of 40% or more.
 
-In this first version of the App you can assume that there will only ever be four modules in a course, and no final grade can calculated unless the student has completed four modules (passed with a mark of 40% or more).  
+In this first version of the App, you can assume that there will only ever be four modules in a course, and no final grade can be calculated unless the student has completed four modules (passed with a mark of 40% or more).  
 
 You can use an ArrayList to store 4 modules, or you can simply have four attributes in a Course, one for each of the modules.
 
@@ -74,22 +74,28 @@ Code needs to be added to:-
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
 
-The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
+The tests can be completed using the BlueJ object-bench and some test code.  The results are recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage1)     
-[Link to the Terminal Window Tests Stage 2]()
+[Link to the Terminal Window Tests Stage 2.0](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage2.0)
+[Link to the Terminal Window Tests Stage 2.5](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/teststage2.5)
 
+## Data Validation Testing
+
+1. Test that a mark of fewer than 40 results in a Fail grade and no overall course grade.
+2. Test what happens if a mark is set over 100 and less than zero.
+3. Test what happens if a 5th module is added.
+[Link to the Validation Terminal](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/Data%20Validation/Data%20Validation%20Test)
+[Link to the Validation Explenation](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app212-grades/tests/Data%20Validation/Data%20Validation%20Expenation.png)
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. It is reliant on test scores is out of 100.
+2. So as an improvement, it could convert test scores into a percentage using values the user inputs i.e score/total possible score
+3. There is no room for extra credit.
+4. My code does not produce a 0 as an overall grade if one of the module grades is a fail. I would need an "if/else" statement to say "if there is a mark <40, make finalGrade F. else display finalGrade." I do not know where in the code to put this statement though. 
+5. 
