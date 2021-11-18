@@ -66,16 +66,16 @@ Test stage 2 of your app by:-
 
 <em>To be added by the student</em>
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
-
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app213-products/tests/Testing%20Stage%201)     
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app213-products/tests/Testing%20Stage%202)        
+[A Link to the Code for this App](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app213-products/tests/code.txt)
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. User Interface
+2. When you add items to a stock list, the latest one to be added is shown first.
+3. To fix this, an ordering system based on the item ID's would be beneficial.
+4. ID numbers can be given automatically to new items, to avoid duplicates and the need for a recond system for storing ID numbers.
+5. A logging of the price of each item, which can then be used to generate a total net profit from items bought and sold.
