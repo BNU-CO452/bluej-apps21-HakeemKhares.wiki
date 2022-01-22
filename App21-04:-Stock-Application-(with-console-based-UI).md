@@ -2,7 +2,7 @@
 This is the first app that has a user interface, and therefore does not need to use the BlueJ Object-Bench which is a unique feature of BlueJ.
 Some students might like to switch to a professional Java IDE at this point.  The recommended IDE is IntelliJ, please read the [Java IDE wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs) and use this [IntelliJ Template Repository](https://github.com/BNU-CO452/IJ-App214-stock/tree/master)
 
-![BlueJ Image](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/design.PNG)
+[BlueJ Image](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/design.PNG)
 
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the ProductList which contained a list of products that were being delivered and sold.
@@ -11,7 +11,7 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
+[Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
 
 ## Requirements
 ### "Running" a Java Program 
@@ -40,7 +40,7 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Remove** Product by ID
 2. **Print** all the products 
 3. **Quit** the application
-![Basic Requirements](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/basic%20req)
+[Basic Requirements](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/basic%20req)
 
 ### Main Requirements
 
@@ -58,7 +58,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ### Advanced Requirements
 1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 
-![Main and Advanced Req](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/main%20and%20advanced%20req)
+[Main and Advanced Req](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/main%20and%20advanced%20req)
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
