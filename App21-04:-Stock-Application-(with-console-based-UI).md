@@ -40,6 +40,7 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Remove** Product by ID
 2. **Print** all the products 
 3. **Quit** the application
+![Basic Requirements](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/basic%20req)
 
 ### Main Requirements
 
@@ -57,49 +58,12 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ### Advanced Requirements
 1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 
-## Program Design
-### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
-
-### UML: Class Diagram (10 marks)
-
-#### Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
-
-Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
-
-*The student must replace this UML diagram with their own class diagram!*
-
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
-## Testing
-
-### Black Box Testing (10 marks)
-
-*The student must complete the following black box tests.  The actual product name and id can be changed*
-
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
-
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+![Main and Advanced Req](https://github.com/BNU-CO452/bluej-apps21-HakeemKhares/blob/master/app214-stock/tests/main%20and%20advanced%20req)
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Ability to edit product names.
+2. Ability to sort ID numbers when you add/remove them.
+3. Being able to group items into categories for easier search.
+4. Selling and buying items in greater quantities than 10 per input.
+5. Some items might be bigger than others, you might be able to store 100 tv's and 2000 toothbrushes in the same space, meaning having one max capacity for every item would be detrimental for a business. 
